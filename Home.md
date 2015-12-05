@@ -1,8 +1,8 @@
-This is the home page for your SDSS project.
+# StormManager — Emergency response planning plugin for QGIS
 
-Include:
-* Project title
-* Authors names
-* Scenario
-* Implementation platform
+**Authors:** Balázs Dukai and Yuxuan Kang
+
+**Scenario:** Storm in Rotterdam
+
+**Implementation platform:** QGIS
 
