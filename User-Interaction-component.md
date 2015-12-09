@@ -7,3 +7,6 @@ It should include:
 
 ## Use case
 ![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/use_case.png)
+
+## GUI draft
+
