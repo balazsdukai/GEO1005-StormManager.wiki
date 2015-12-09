@@ -4,3 +4,5 @@ It should include:
 * Diagram of the user experience workflow
 * Explanation of the GUI concept, using sketches and diagrams
 * Screenshots of the actual GUI and application window in its various states, to demonstrate specific features
+
+## Use case
