@@ -7,10 +7,6 @@ List, describe and illustrate its main features, covering the different componen
 * Reporting
 
 ---
-title: GEO1005 Project – Storm manager
-author: Balázs Dukai (4516001), Yuxuan Kang (4504410)
-date: November 19, 2015
----
 
 **Scenario: Crisis Management in a Storm event** 
 
@@ -81,21 +77,6 @@ date: November 19, 2015
 		+ Numbers showing the required nr. of fire trucks above the affected areas.
 		+ Highlight special locations if they are on fire.
 
-## Questions
-
-1. How to subdivide the output layers? Overview layer vs. thematic layers for transportation, buildings etc.
-
-2. Should the plugin be able to subset the data / analyse only a selection of the data, or the data is already prepared and clipped to the correct extent?
-
-3. How regularly are the data going to be updated? What are communication channels? Phone, web server, ...?
-
-4. What about simulation models? Should we write them? What about dynamic input data, for the weather forecast for example? 
-	+ A possibility for simulation whould be:
-		Dynamic input data for weather forecast, but the simulations are based on a single time which is selected by the user. This way the simulations become simpler and faster. For example the user can select between now, in 1 hour, in 2 hours and in 3 hours time span. Then he gets an output based on the time he selected.
-
-5. Who is providing information about damages and when? Should we predict where damage is likely to happen, or only take into account damages that have alrady happened and have been reported by someone?
-
-6. Is crisis management about a crisis that has happened, or about a crisis that is likely/going to happen?
 
 ## 27.11.2015 – 1st project discussion with supervisor	
 
