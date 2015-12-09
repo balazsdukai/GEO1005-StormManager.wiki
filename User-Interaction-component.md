@@ -6,3 +6,4 @@ It should include:
 * Screenshots of the actual GUI and application window in its various states, to demonstrate specific features
 
 ## Use case
+![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/use_case.png)
