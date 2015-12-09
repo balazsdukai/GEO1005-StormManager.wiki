@@ -9,4 +9,4 @@ Describe in specific terms the data component of the SDSS:
 * other packages and functions used for data handling (if any)
 
 ## Data model
-![Data model](./GEO1005-StormManager/document/data_model.png )
+![Data model](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/data_model.png)
