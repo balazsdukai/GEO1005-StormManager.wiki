@@ -9,4 +9,4 @@ It should include:
 ![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/use_case.png)
 
 ## GUI draft
-
+![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/UI_draft.jpg)
