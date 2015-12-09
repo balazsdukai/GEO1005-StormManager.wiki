@@ -4,5 +4,5 @@
 
 **Scenario:** Storm in Rotterdam
 
-**Implementation platform:** QGIS
+**Implementation platform:** Windows and Ubuntu Linux
 
