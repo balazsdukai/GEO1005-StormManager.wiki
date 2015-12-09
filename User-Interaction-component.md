@@ -10,3 +10,6 @@ It should include:
 
 ## GUI draft
 ![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/UI_draft.jpg)
+
+## The decision support process
+![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/DSS_process.png)
