@@ -9,7 +9,7 @@
 **Requirements**
 + QGIS >2.8
 + Python 2.7
-+ Matplotlib 1.3.1
-+ Pandas 0.17.1
-+ NumPy 1.8.2
++ Matplotlib 1.3
++ Pandas 0.17
++ NumPy 1.8
 
