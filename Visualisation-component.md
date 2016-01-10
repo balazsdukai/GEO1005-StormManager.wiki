@@ -22,5 +22,5 @@ This chart shows the frequency and speed of wind blowing from each direction. Th
 
 The bar chart shows what wind speeds can be expected in the coming hours in the area. The horizontal red line marks the point of highly dangerous wind speed (hurricane) which poses a safety hazard on every unit working on the field. On the x-axis of the chart the hours are marked, on the y-axis the wind speeds in kmh are marked.
 
-    def plotChart() comes here
+    def plotChart() comes here when its finalized
 
