@@ -9,7 +9,7 @@ It should include:
  ![Use case diagram](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/use_case_v2.png) 
 
 ### User experience workflow in case of a fire
-![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/UI_draft.jpg)
+![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/use_case_fire-decision.jpg)
 
-## The decision support process
+### The decision support process
 ![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/DSS_process.png)
