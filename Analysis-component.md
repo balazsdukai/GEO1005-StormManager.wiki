@@ -19,3 +19,24 @@ Besides, sometimes only assigning the closest facilities is not enough or not al
 ### Spatial analysis algorithm used
 
 The shortest route analysis uses Dijkstra algorithm, and our plugin calculate the routes from one event to all the facilities, and compare them to choose the shortest one. If there is no civil damage in a event, then it will only calculate one route to the closest fire station, otherwise it will figure out two routes including one route to closest hospital.
+
+### functions created for data analysis
+
+There are four functions created for data analysis.
+
+ def getNetwork(self):
+        roads_layer = uf.getLegendLayerByName(self.iface, 'Roads')
+        if roads_layer:
+            # see if there is an obstacles layer to subtract roads from the network
+            obstacles_layer = uf.getLegendLayerByName(self.iface, "Obstacles")
+            if obstacles_layer:
+                # retrieve roads outside obstacles (inside = False)
+                features = uf.getFeaturesByIntersection(roads_layer, obstacles_layer, False)
+                # add these roads to a new temporary layer
+                road_network = uf.createTempLayer('Temp_Network', 'LINESTRING', roads_layer.crs().postgisSrid(), [], [])
+                road_network.dataProvider().addFeatures(features)
+            else:
+                road_network = roads_layer
+            return road_network
+        else:
+            return
