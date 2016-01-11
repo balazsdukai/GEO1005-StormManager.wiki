@@ -25,4 +25,9 @@ The shortest route analysis uses Dijkstra algorithm, and our plugin calculate th
 There are four functions created for data analysis.
 
 * getNetwork(self): This function is to get the road network as network for analysis
-*
+
+* buildNetwork(self,eventFeature,facilityName): This function is used to buildNetwork, parameter eventFeature is featurelist class, giving the origin of the route and parameter facilityName give the name of destination layer.
+
+* shortestRoute(self, tied_points): give the parameter tied_points of origin and destinations, this function will calculate all the route from the origin to destinations and choose the shortest one as result.
+
+*calculateRoute(self): This function is outer function which organizes the input data and calls buildNetwork() and shortestRoute()
