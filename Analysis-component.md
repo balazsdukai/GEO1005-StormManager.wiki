@@ -24,4 +24,5 @@ The shortest route analysis uses Dijkstra algorithm, and our plugin calculate th
 
 There are four functions created for data analysis.
 
-* getNetwork(self)
+* getNetwork(self): This function is to get the road network as network for analysis
+*
