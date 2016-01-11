@@ -24,19 +24,4 @@ The shortest route analysis uses Dijkstra algorithm, and our plugin calculate th
 
 There are four functions created for data analysis.
 
- def getNetwork(self):
-        roads_layer = uf.getLegendLayerByName(self.iface, 'Roads')
-        if roads_layer:
-            # see if there is an obstacles layer to subtract roads from the network
-            obstacles_layer = uf.getLegendLayerByName(self.iface, "Obstacles")
-            if obstacles_layer:
-                # retrieve roads outside obstacles (inside = False)
-                features = uf.getFeaturesByIntersection(roads_layer, obstacles_layer, False)
-                # add these roads to a new temporary layer
-                road_network = uf.createTempLayer('Temp_Network', 'LINESTRING', roads_layer.crs().postgisSrid(), [], [])
-                road_network.dataProvider().addFeatures(features)
-            else:
-                road_network = roads_layer
-            return road_network
-        else:
-            return
+* getNetwork(self)
