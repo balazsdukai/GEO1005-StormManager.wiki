@@ -5,10 +5,10 @@ It should include:
 * Explanation of the GUI concept, using sketches and diagrams
 * Screenshots of the actual GUI and application window in its various states, to demonstrate specific features
 
-## Use case
- ![Use case diagram](GEO1005-StormManager/document/use_case_v2.png) 
+### Use case
+ ![Use case diagram](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/use_case_v2.png) 
 
-## GUI draft
+### User experience workflow in case of a fire
 ![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/UI_draft.jpg)
 
 ## The decision support process
