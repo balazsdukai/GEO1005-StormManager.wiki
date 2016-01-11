@@ -13,7 +13,7 @@ Install our plugin named "Storm Manager" and you may find when you load the plug
 
 ### Display functionality
 
-Currently, the symbols are categoried in 3 ways. The first one is by the status of the event, the red symbol means the event is still active not solved, the black one means the event is settled. Secondly, by the type of event, our plugin currently supports fallen tree, collapse buildings and fire. Thirdly, by whether there is civil damage in this event, if there is, then the symbol will consist of two parts, with one person in this symbol and if not, only the symbol for the event itself.
+Currently, the symbols are categorized in 3 ways. The first one is by the status of the event, the red symbol means the event is still active not solved, the black one means the event is settled. Secondly, by the type of event, our plugin currently supports fallen tree, collapse buildings and fire. Thirdly, by whether there is civil damage in this event, if there is, then the symbol will consist of two parts, with one person in this symbol and if not, only the symbol for the event itself.
 
 ### Shortest route
 
