@@ -16,4 +16,6 @@ First, the plugin reads all the data it needs according to the names of the laye
 
 Besides, sometimes only assigning the closest facilities is not enough or not always suitable. For example, if the closest facilities are not capable of dealing with this event or not enough staff are there, ready for crisis responses, then other facilities should be assigned to solve the event. So our plugin also provides the possibility that the user can choose any facility they want to assign to the event, this functionality extends the usability of the plugin, making it more fit in reality.
 
+### Spatial analysis algorithm used
 
+The shortest route analysis uses Dijkstra algorithm, and our plugin calculate the routes from one event to all the facilities, and compare them to choose the shortest one. If there is no civil damage in a event, then it will only calculate one route to the closest fire station, otherwise it will figure out two routes including one route to closest hospital.
