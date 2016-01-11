@@ -30,4 +30,4 @@ There are four functions created for data analysis.
 
 * shortestRoute(self, tied_points): give the parameter tied_points of origin and destinations, this function will calculate all the route from the origin to destinations and choose the shortest one as result.
 
-*calculateRoute(self): This function is outer function which organizes the input data and calls buildNetwork() and shortestRoute()
+* calculateRoute(self): This function is outer function which organizes the input data and calls buildNetwork() and shortestRoute()
