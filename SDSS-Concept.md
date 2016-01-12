@@ -1,4 +1,4 @@
-Describe the objective of the SDSS with reference to the chosen scenario.
+* * Describe the objective of the SDSS with reference to the chosen scenario.
 List, describe and illustrate its main features, covering the different components of a SDSS:
 * User Interaction
 * Data
@@ -29,7 +29,10 @@ List, describe and illustrate its main features, covering the different componen
         * fire event should be given more attention in case the event will expand
 
 + Which facilities should take charge of a certain event
-
++ Which areas need to be provided help first?
+	+ dangerous industries
+	+ schools
+	+ hospitals
 ----------------------------------------
 
 + Which are the blocked roads?
