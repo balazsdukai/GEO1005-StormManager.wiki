@@ -75,10 +75,10 @@ List, describe and illustrate its main features, covering the different componen
 
 + Event display:
       + Input:
-            + report layer
-            + symbol files (.svg file) 
+           + report layer
+           + symbol files (.svg file) 
       + Output:
-            + event features which are symbolized
+           + event features which are symbolized
 
 + Facilities assigned:
       + Input:
