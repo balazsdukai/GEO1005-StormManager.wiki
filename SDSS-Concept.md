@@ -24,9 +24,11 @@ List, describe and illustrate its main features, covering the different componen
 
 + how many events are happening? And what is the information of these events including status,civil damage, type etc.
 + Which event need to be provided help first?
+
         + event with civil damage
         + event with more people involved
         + fire event should be given more attention in case the event will expand
+
 + Which facilities should take charge of a certain event
 
 ----------------------------------------
