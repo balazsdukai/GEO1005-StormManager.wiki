@@ -7,7 +7,7 @@
 **Implementation platform:** MS Windows 7 and Ubuntu Linux (Ubuntu 14.04.3 LTS)
 
 **Requirements**
-+ QGIS >2.8
++ QGIS >2.0
 + Python 2.7
 + Matplotlib 1.3
 + Pandas 0.17
