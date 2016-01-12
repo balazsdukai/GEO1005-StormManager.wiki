@@ -22,13 +22,14 @@ List, describe and illustrate its main features, covering the different componen
 
 ## Decisions
 
+---------------------------------------
 + how many events are happening? And what is the information of these events including status,civil damage, type etc.
 + Which event need to be provided help first?
       + event with civil damage
       + event with more people involved
       + fire event should be given more attention in case the event will expand
 + Which facilities should take charge of a certain event
-
++ Whether an event has been resolved 
 ----------------------------------------
 
 + Which are the blocked roads?
@@ -44,11 +45,13 @@ List, describe and illustrate its main features, covering the different componen
 ## What will it do?
 
 **General input and output:**
+--------------------------------------------
+
 + Input:
         + Layers already loaded into QGIS. The input layers include report layer, hospital layer, fire station layer, road network layer.
         + Storm information
 + Output:
-        + QGIS report layer
+        + QGIS report layer with 
 --------------------------------------------
 + Input:
 	+ Layers already loaded into QGIS. The input layers are both hazard and impact layers.
