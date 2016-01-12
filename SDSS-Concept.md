@@ -51,10 +51,10 @@ List, describe and illustrate its main features, covering the different componen
 --------------------------------------------
 
 + Input:
-        + Layers already loaded into QGIS. The input layers include report layer, hospital layer, fire station layer, road network layer.
-        + Storm information
+       + Layers already loaded into QGIS. The input layers include report layer, hospital layer, fire station layer, road network layer.
+       + Storm information
 + Output:
-        + QGIS report layer with facilities assigned
+       + QGIS report layer with facilities assigned
         + Route layer containing shortest routes from event to facilities
 
 + The analysis functions are preset. Basically the user is able to perform impact assessment with less "clicks" than normal, because the plugin takes care of the details. This way time is saved.
