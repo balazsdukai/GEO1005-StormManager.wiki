@@ -13,3 +13,5 @@
 + Pandas 0.17
 + NumPy 1.8
 
+**IMPORTANT**
+Load the stormManager.qgs project file first and load the plugin only after that, otherwise the plugin doesn't work. If you keep getting errors, try restarting QGIS. See more under the Known Issues section.
