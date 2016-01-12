@@ -82,19 +82,19 @@ List, describe and illustrate its main features, covering the different componen
 
 + Facilities assigned:
       + Input:
-            + report layer
-            + fire station layer
-            + hospital layer
-            + road network layer
+           + report layer
+           + fire station layer
+           + hospital layer
+           + road network layer
       + Output:
-            + modified report layer with assigned facilities information 
+           + modified report layer with assigned facilities information 
 
 + Shortest route:
       + Input:
-            + report layer
-            + fire station layer
-            + hospital layer
-            + road network layer
+           + report layer
+           + fire station layer
+           + hospital layer
+           + road network layer
       + Output:
             + route layer with all the routes calculated
 
