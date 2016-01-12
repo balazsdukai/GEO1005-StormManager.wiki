@@ -33,6 +33,7 @@ List, describe and illustrate its main features, covering the different componen
 	+ dangerous industries
 	+ schools
 	+ hospitals
+
 ----------------------------------------
 
 + Which are the blocked roads?
