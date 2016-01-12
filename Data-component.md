@@ -1,13 +1,3 @@
-Describe the rationale behind the choice of data for the given scenario.
-
-Describe in specific terms the data component of the SDSS:
-* type of data used
-* input format
-* data (structure) requirements
-* output format
-* functions created for data handling
-* other packages and functions used for data handling (if any)
-
 ### Data types used
 
 The required input formats are given in [data type; units]. The required file and field names are give in *italics* either with, or without file extension. For example the wind data file is named *wind.csv*, has a field named *speed* [Float; km/h], where values of wind speed are given as floating point numbers and in units of km/h.
