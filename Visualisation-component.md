@@ -1,11 +1,3 @@
-Describe the rationale behind the choice of visualisation techniques for the given scenario.
-
-Describe in specific terms the visualisation component of the SDSS:
-* visualisation elements (maps and/or charts)
-* design characteristics of individual elements
-* functions created for data visualisation
-* other packages and functions used for data visualisation (if any)
-
 ### Rule-based event symbols
 
 Events are differentiated in their type of damage (fire, fallen tree, collapsed building), in their state (active, resolved) and whether humans are injured in the event or not. Respectively this differentiation is reflected in the symbols as well. The state of an event displayed with alternating colours, where red indicates active or unresolved events, and and black indicates resolved events. The type of the damage is indicated with the shape of the symbol, thus each damage type has a unique symbol shape. The symbol shape should resemble the damage it depicts. At last, if there are humans injured by the event a human figure appears besides the event's symbol.
