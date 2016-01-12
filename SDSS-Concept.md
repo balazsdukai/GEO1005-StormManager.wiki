@@ -51,8 +51,8 @@ List, describe and illustrate its main features, covering the different componen
 --------------------------------------------
 
 + Input:
-        + Layers already loaded into QGIS. The input layers include report layer, hospital layer, fire station layer, road network layer.
-       + Storm information
+       + Layers already loaded into QGIS. The input layers include report layer, hospital layer, fire station layer, road network layer.
+      + Storm information
 + Output:
        + QGIS report layer with facilities assigned
         + Route layer containing shortest routes from event to facilities
