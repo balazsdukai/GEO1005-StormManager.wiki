@@ -91,7 +91,7 @@ List, describe and illustrate its main features, covering the different componen
 
 + Shortest route:
       + Input:
-           + report layer
+            + report layer
             + fire station layer
             + hospital layer
             + road network layer
