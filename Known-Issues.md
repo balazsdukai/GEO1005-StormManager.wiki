@@ -6,6 +6,8 @@ When loading the plugin, the QGIS project file "stormManager.qgs" has to be load
 
 *IndexError: list index out of range*
 
+If you keep getting errors even after closing the plugin, loading the project and reopening the plugin, restarting QGIS solves the issue.
+
 **2. Wind chart disappears**
 
 If the layer selection is changed in the Event Info tab, the data from the wind charts disappear. Wind data can only be analysed prior changing the layer selection in the Event Info tab.
