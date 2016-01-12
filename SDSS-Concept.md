@@ -74,29 +74,29 @@ List, describe and illustrate its main features, covering the different componen
 ----------------------------------------------
 
 + Event display:
-        + Input:
-               + report layer
-               + symbol files (.svg file) 
-        + Output:
-               + event features which are symbolized
+      + Input:
+            + report layer
+            + symbol files (.svg file) 
+      + Output:
+            + event features which are symbolized
 
 + Facilities assigned:
-        + Input:
-               + report layer
-               + fire station layer
-               + hospital layer
-               + road network layer
-        + Output:
-               + modified report layer with assigned facilities information 
+      + Input:
+            + report layer
+            + fire station layer
+            + hospital layer
+            + road network layer
+      + Output:
+            + modified report layer with assigned facilities information 
 
 + Shortest route:
-        + Input:
-               + report layer
-               + fire station layer
-               + hospital layer
-               + road network layer
-        + Output:
-               + route layer with all the routes calculated
+      + Input:
+            + report layer
+            + fire station layer
+            + hospital layer
+            + road network layer
+      + Output:
+            + route layer with all the routes calculated
 
 ----------------------------------------------
 + Blocked roads:
