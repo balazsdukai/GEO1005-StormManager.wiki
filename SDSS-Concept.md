@@ -96,7 +96,7 @@ List, describe and illustrate its main features, covering the different componen
            + hospital layer
            + road network layer
       + Output:
-            + route layer with all the routes calculated
+           + route layer with all the routes calculated
 
 ----------------------------------------------
 + Blocked roads:
