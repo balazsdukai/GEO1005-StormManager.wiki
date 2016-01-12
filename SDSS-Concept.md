@@ -27,7 +27,6 @@ List, describe and illustrate its main features, covering the different componen
       + event with civil damage
       + event with more people involved
       + fire event should be given more attention in case the event will expand
-
 + Which facilities should take charge of a certain event
 
 ----------------------------------------
@@ -45,7 +44,12 @@ List, describe and illustrate its main features, covering the different componen
 ## What will it do?
 
 **General input and output:**
-
++ Input:
+        + Layers already loaded into QGIS. The input layers include report layer, hospital layer, fire station layer, road network layer.
+        + Storm information
++ Output:
+        + QGIS report layer
+--------------------------------------------
 + Input:
 	+ Layers already loaded into QGIS. The input layers are both hazard and impact layers.
 	+ mouse input as click on a point or trace a polygon
