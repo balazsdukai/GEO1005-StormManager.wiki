@@ -28,6 +28,7 @@ List, describe and illustrate its main features, covering the different componen
         + event with more people involved
         + fire event should be given more attention in case the event will expand
 + Which facilities should take charge of a certain event
+
 ----------------------------------------
 
 + Which are the blocked roads?
