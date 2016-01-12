@@ -49,12 +49,5 @@
       + Output:
            + route layer with all the routes calculated
 
-## 27.11.2015 – 1st project discussion with supervisor	
-
-User group: 
-
-+ The C&C Center decision makers who are working probably in a group, staring at a big (touch)screen and checking the events popping up. They will make their decisions based on what happens where, how urgent and how severe the event is. 
-+ The SDSS have a simple user interface where they can select different base maps (satellite image or road network), events are depicted with simbols, users can place simbols (drag & drop), delineate damaged areas based on damage type and level
-
 ## Information flow in the SDSS
 ![](https://github.com/balazsdukai/GEO1005-StormManager/blob/master/document/data_model_draft/information_flow.png)
